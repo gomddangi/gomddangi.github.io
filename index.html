@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모든 순간을 기록하는 메모장</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- External JS -->
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!-- 토스트 알림 메시지 -->
+    <div id="toast" class="toast">메모가 저장되었습니다!</div>
+
+    <main class="memo-container">
+        <header class="memo-header">
+            <h1>간단한 메모장</h1>
+            <p>생각과 아이디어를 자유롭게 기록하고 저장해보세요.</p>
+        </header>
+
+        <!-- 메모 작성 폼 -->
+        <form id="memo-form">
+            <fieldset>
+                <legend>메모 작성</legend>
+                
+                <div class="form-group">
+                    <label for="memo-title">제목</label>
+                    <input type="text" id="memo-title" name="title" class="form-control" placeholder="제목을 입력하세요..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="memo-content">내용</label>
+                    <textarea id="memo-content" name="content" class="form-control" placeholder="내용을 입력하세요..." required></textarea>
+                </div>
+
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-primary" id="btn-save">저장</button>
+                    <button type="reset" class="btn btn-secondary" id="btn-reset">초기화</button>
+                </div>
+            </fieldset>
+        </form>
+
+        <div class="divider"></div>
+
+        <!-- 저장된 메모 목록 섹션 -->
+        <section class="memo-list-section">
+            <div class="memo-list-section-header">
+                <h2>저장된 메모</h2>
+                <span class="memo-count" id="memo-count">0개</span>
+            </div>
+            <div class="memo-list" id="memo-list">
+                <!-- JavaScript를 이용해 저장된 메모가 동적으로 삽입됩니다. -->
+            </div>
+        </section>
+    </main>
+</body>
+</html>
